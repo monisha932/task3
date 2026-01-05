@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern SaaS Homepage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --secondary: #22c55e;
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #1e293b, var(--bg));
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 24px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 24px;
+      color: white;
+    }
+
+    nav a {
+      margin-left: 24px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    nav a:hover { color: white; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 48px;
+      padding: 96px 0;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      line-height: 1.1;
+      font-weight: 800;
+    }
+
+    .hero p {
+      margin-top: 20px;
+      font-size: 18px;
+      color: var(--muted);
+    }
+
+    .buttons {
+      margin-top: 32px;
+      display: flex;
+      gap: 16px;
+    }
+
+    .btn {
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #6366f1);
+      color: white;
+      box-shadow: 0 10px 30px rgba(79,70,229,0.4);
+    }
+
+    .btn-secondary {
+      border: 1px solid #334155;
+      color: var(--text);
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, #020617, var(--card));
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .stat {
+      background: #020617;
+      padding: 24px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .stat h3 { font-size: 28px; }
+    .stat p { color: var(--muted); }
+
+    .features {
+      padding: 96px 0;
+    }
+
+    .features h2 {
+      text-align: center;
+      font-size: 40px;
+      font-weight: 800;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .feature {
+      background: var(--card);
+      padding: 28px;
+      border-radius: 18px;
+      border: 1px solid #1f2937;
+    }
+
+    .feature h3 { margin-bottom: 12px; }
+    .feature p { color: var(--muted); }
+
+    .cta {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-radius: 24px;
+      padding: 64px;
+      text-align: center;
+      margin-bottom: 64px;
+    }
+
+    .cta h2 { font-size: 40px; font-weight: 800; }
+    .cta p { margin: 16px 0 32px; font-size: 18px; }
+
+    footer {
+      text-align: center;
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .buttons { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">SaaSify</div>
+      <nav>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Docs</a>
+        <a href="#" class="btn btn-primary">Get Started</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Build, Scale & Launch Your SaaS Faster</h1>
+        <p>An all‑in‑one modern platform to manage analytics, automation, and growth—without complexity.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#">Start Free Trial</a>
+          <a class="btn btn-secondary" href="#">View Demo</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><h3>10k+</h3><p>Teams</p></div>
+          <div class="stat"><h3>99.9%</h3><p>Uptime</p></div>
+          <div class="stat"><h3>24/7</h3><p>Support</p></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Live Dashboard Preview</h3>
+        <p style="margin-top:12px;">Real‑time metrics, usage insights, and growth analytics in one place.</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>Powerful Features</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Smart Analytics</h3>
+          <p>Track usage, retention, and revenue with real‑time insights.</p>
+        </div>
+        <div class="feature">
+          <h3>Automation</h3>
+          <p>Automate workflows and reduce manual effort across teams.</p>
+        </div>
+        <div class="feature">
+          <h3>Secure by Design</h3>
+          <p>Enterprise‑grade security with built‑in compliance.</p>
+        </div>
+        <div class="feature">
+          <h3>Scalable API</h3>
+          <p>Integrate seamlessly with your existing stack.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Start Growing Today</h2>
+      <p>Join thousands of teams building faster with SaaSify.</p>
+      <a class="btn btn-secondary" href="#">Create Free Account</a>
+    </section>
+
+    <footer>
+      © 2026 SaaSify. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
